@@ -1,0 +1,9 @@
+comparison_id,dataset,n_total,n_train,n_test,split_seed,model,kernel,C,gamma,accuracy,precision,recall,f1_score,training_time_s,prediction_time_s,notes,same_split_as_quantum
+CMP_01_quantum_alpha0.5,two_moons,30,24,6,42,QuantumSVM,precomputed_ZZFeatureMap_alpha0.5,1.0,N/A,0.6667,0.6000,1.0000,0.7500,7.177s_kernel,0.0,Experiment_51_alpha=0.5,yes
+CMP_01_quantum_alpha1.0,two_moons,30,24,6,42,QuantumSVM,precomputed_ZZFeatureMap_alpha1.0,1.0,N/A,0.6667,0.6667,0.6667,0.6667,4.347s_kernel,0.0,Experiment_51_alpha=1.0,yes
+CMP_01_quantum_alpha2.0,two_moons,30,24,6,42,QuantumSVM,precomputed_ZZFeatureMap_alpha2.0,1.0,N/A,0.6667,0.6000,1.0000,0.7500,1.612s_kernel,0.0,Experiment_51_alpha=2.0,yes
+CMP_01_rbf_classical,two_moons,30,24,6,42,RBF_SVM,rbf,1.0_CV_tuned,1.0_CV_tuned,0.8333,0.7500,1.0000,0.8571,0.000999,0.001001,Experiment_51_same_split,yes
+CMP_02_quantum,two_moons,40,32,8,42,QuantumSVM,precomputed_ZZFeatureMap_alpha1.0,1.0,N/A,0.6250,0.6000,0.7500,0.6667,2.315s_kernel,0.001468,Experiment_3,no
+CMP_02_rbf_n80,two_moons,80,64,16,42,RBF_SVM,rbf,10.0_CV_tuned,1.0_CV_tuned,1.0000,1.0000,1.0000,1.0000,0.000818,0.000107,Experiment_1_different_n,no
+CMP_03_quantum,two_moons,30,24,6,42,QuantumSVM,precomputed_ZZFeatureMap_alpha1.0,1.0,N/A,0.8333,1.0000,0.6667,0.8000,8.194s_kernel,0.0,Experiment_50,no
+CMP_03_linear_n60,two_moons,60,48,12,42,Linear_SVM,linear,1.0_CV_tuned,N/A,0.8333,0.8333,0.8333,0.8333,0.001008,0.0,Experiment_33_different_n,no

@@ -1,0 +1,5 @@
+dataset_name,source_function,type,n_samples_total,n_features_total,n_classes,class_balance,noise,factor,feature_names,quantum_features_used,preprocessing,notes
+two_moons,sklearn.datasets.make_moons,synthetic_nonlinear,variable,2,2,balanced_50_50,0.1,N/A,"feature_0,feature_1",2,StandardScaler_train_only,"Primary experimental dataset; nonlinear binary; balanced classes"
+circles,sklearn.datasets.make_circles,synthetic_nonlinear,variable,2,2,balanced_50_50,0.1,0.5,"feature_0,feature_1",2,StandardScaler_train_only,"Concentric rings; inner/outer radius ratio=0.5"
+iris,sklearn.datasets.load_iris,real_world,150,4,3,balanced_50_50,N/A,N/A,"sepal_length,sepal_width,petal_length,petal_width","first n_qubits features",StandardScaler_train_only,"Sub-sampled if requested n < 150; multiclass macro averaging"
+breast_cancer,sklearn.datasets.load_breast_cancer,real_world,569,30,2,unbalanced_212_357,N/A,N/A,30_mean_measurements,"first n_qubits features (mean measurements)",StandardScaler_train_only,"Feature selection critical for quantum (30 features -> n_qubits); unbalanced classes"

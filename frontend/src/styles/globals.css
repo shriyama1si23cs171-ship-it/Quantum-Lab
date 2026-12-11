@@ -1,0 +1,171 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-bg-primary: #0B1020;
+    --color-bg-secondary: #111A2E;
+    --color-bg-card: #172238;
+    --color-accent-violet: #8B7CFF;
+    --color-accent-cyan: #43D9E6;
+    --color-success: #42C99A;
+    --color-warning: #F0B65A;
+    --color-text-primary: #F4F6FC;
+    --color-text-secondary: #A7B2C8;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-navy-950 text-text-primary font-sans;
+    font-size: 15px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-semibold;
+    letter-spacing: -0.02em;
+  }
+
+  code, pre, .mono {
+    @apply font-mono;
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: #111A2E; }
+  ::-webkit-scrollbar-thumb { background: rgba(139,124,255,0.3); border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: rgba(139,124,255,0.5); }
+}
+
+@layer components {
+  .card {
+    @apply bg-navy-800 border border-border rounded-card shadow-card;
+  }
+
+  .card-hover {
+    @apply card transition-all duration-200 hover:border-violet/30 hover:shadow-card-hover;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-violet text-white font-medium text-sm
+           transition-all duration-150 hover:bg-violet-dark active:scale-95
+           disabled:opacity-50 disabled:cursor-not-allowed disabled:active:scale-100;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-navy-700 text-text-primary
+           border border-border font-medium text-sm transition-all duration-150
+           hover:bg-navy-600 hover:border-violet/30 active:scale-95
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-text-secondary text-sm
+           transition-all duration-150 hover:bg-navy-700 hover:text-text-primary;
+  }
+
+  .input-field {
+    @apply w-full bg-navy-900 border border-border rounded-lg px-3 py-2 text-sm text-text-primary
+           placeholder:text-text-muted
+           focus:outline-none focus:border-violet/50 focus:ring-1 focus:ring-violet/20
+           transition-colors duration-150;
+  }
+
+  .select-field {
+    @apply input-field cursor-pointer appearance-none;
+  }
+
+  .label {
+    @apply block text-xs font-medium text-text-secondary uppercase tracking-wider mb-1.5;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs font-medium;
+  }
+
+  .badge-violet { @apply badge bg-violet/15 text-violet; }
+  .badge-cyan { @apply badge bg-cyan-accent/15 text-cyan-accent; }
+  .badge-success { @apply badge bg-success/15 text-success; }
+  .badge-warning { @apply badge bg-warning/15 text-warning; }
+  .badge-error { @apply badge bg-red-500/15 text-red-400; }
+  .badge-muted { @apply badge bg-navy-700 text-text-secondary; }
+
+  .metric-card {
+    @apply card p-5 flex flex-col gap-2;
+  }
+
+  .metric-value {
+    @apply font-mono text-2xl font-semibold text-text-primary;
+  }
+
+  .metric-label {
+    @apply text-xs text-text-secondary uppercase tracking-wider;
+  }
+
+  .section-header {
+    @apply flex items-center justify-between mb-6;
+  }
+
+  .section-title {
+    @apply text-xl font-heading font-semibold text-text-primary;
+  }
+
+  .divider {
+    @apply border-t border-border my-4;
+  }
+
+  .table-wrapper {
+    @apply overflow-x-auto rounded-card border border-border;
+  }
+
+  .data-table {
+    @apply w-full text-sm;
+  }
+
+  .data-table th {
+    @apply px-4 py-3 text-left text-xs font-medium text-text-secondary uppercase tracking-wider
+           bg-navy-900 border-b border-border;
+  }
+
+  .data-table td {
+    @apply px-4 py-3 text-text-primary border-b border-border/50;
+  }
+
+  .data-table tr:last-child td {
+    @apply border-b-0;
+  }
+
+  .data-table tbody tr {
+    @apply transition-colors duration-100 hover:bg-navy-700/50;
+  }
+
+  .status-dot {
+    @apply inline-block w-2 h-2 rounded-full;
+  }
+
+  .page-container {
+    @apply p-6 md:p-8 max-w-screen-2xl mx-auto;
+  }
+}
+
+@layer utilities {
+  .text-gradient-violet {
+    @apply bg-gradient-to-r from-violet to-cyan-accent bg-clip-text text-transparent;
+  }
+
+  .bg-grid {
+    background-image: linear-gradient(rgba(139,124,255,0.03) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(139,124,255,0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+}

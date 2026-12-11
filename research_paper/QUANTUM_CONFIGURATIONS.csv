@@ -1,0 +1,7 @@
+config_id,feature_map_type,n_qubits,circuit_depth_reps,input_scaling_alpha,entanglement,data_map_func_single,data_map_func_pair,input_scaling_method,svm_kernel,svm_c,simulator,fidelity_method,kernel_formula
+QC_01,ZZFeatureMap,2,1,1.0,full,x_i,pi_minus_x_i_times_pi_minus_x_j,data_pre_multiplication,precomputed,1.0,StatevectorSampler_exact,ComputeUncompute,K(x_z)=|<phi(x)|phi(z)>|^2
+QC_02,ZZFeatureMap,2,1,0.5,full,x_i,pi_minus_x_i_times_pi_minus_x_j,data_pre_multiplication,precomputed,1.0,StatevectorSampler_exact,ComputeUncompute,K(x_z)=|<phi(alpha*x)|phi(alpha*z)>|^2
+QC_03,ZZFeatureMap,2,1,2.0,full,x_i,pi_minus_x_i_times_pi_minus_x_j,data_pre_multiplication,precomputed,1.0,StatevectorSampler_exact,ComputeUncompute,K(x_z)=|<phi(alpha*x)|phi(alpha*z)>|^2
+QC_04,ZZFeatureMap,2,2,1.0,full,x_i,pi_minus_x_i_times_pi_minus_x_j,data_pre_multiplication,precomputed,1.0,StatevectorSampler_exact,ComputeUncompute,K(x_z)=|<phi(x)|phi(z)>|^2
+QC_05,ZZFeatureMap,3,1,1.0,full,x_i,pi_minus_x_i_times_pi_minus_x_j,data_pre_multiplication,precomputed,1.0,StatevectorSampler_exact,ComputeUncompute,K(x_z)=|<phi(x)|phi(z)>|^2
+QC_06,ZZFeatureMap,4,1,1.0,full,x_i,pi_minus_x_i_times_pi_minus_x_j,data_pre_multiplication,precomputed,1.0,StatevectorSampler_exact,ComputeUncompute,K(x_z)=|<phi(x)|phi(z)>|^2
